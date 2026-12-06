@@ -1,7 +1,7 @@
 {
   "id": "compendium-2024",
   "title": "Compendium 2024",
-  "version": "1.0.3",
+  "version": "1.1.0",
   "compatibility": {
     "minimum": "14",
     "verified": "14"
@@ -14,58 +14,58 @@
   "description": "",
   "packs": [
     {
-      "name": "zjustclasses",
+      "name": "classes",
       "label": "Classes",
       "type": "Item",
-      "path": "packs/zjustclasses",
+      "path": "packs/classes",
       "entity": "Item",
       "system": "dnd5e"
     },
     {
-      "name": "zrealclasses",
+      "name": "subclasses",
       "label": "Subclasses",
       "type": "Item",
-      "path": "packs/zrealclasses",
+      "path": "packs/subclasses",
       "entity": "Item",
       "system": "dnd5e"
     },
     {
-      "name": "zrealfeat",
+      "name": "feats",
       "label": "Feats",
       "type": "Item",
-      "path": "packs/zrealfeat",
+      "path": "packs/feats",
       "entity": "Item",
       "system": "dnd5e"
     },
     {
-      "name": "zrealfeature",
+      "name": "features",
       "label": "Features",
       "type": "Item",
-      "path": "packs/zrealfeature",
+      "path": "packs/features",
       "entity": "Item",
       "system": "dnd5e"
     },
     {
-      "name": "zrealbackground",
+      "name": "backgrounds",
       "label": "Backgrounds",
       "type": "Item",
-      "path": "packs/zrealbackground",
+      "path": "packs/backgrounds",
       "entity": "Item",
       "system": "dnd5e"
     },
     {
-      "name": "zrealspecies",
+      "name": "species",
       "label": "Species",
       "type": "Item",
-      "path": "packs/zrealspecies",
+      "path": "packs/species",
       "entity": "Item",
       "system": "dnd5e"
     },
     {
-      "name": "zrealspell",
+      "name": "spells",
       "label": "Spells",
       "type": "Item",
-      "path": "packs/zrealspell",
+      "path": "packs/spells",
       "entity": "Item",
       "system": "dnd5e"
     }
